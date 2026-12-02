@@ -1,0 +1,15 @@
+[package]
+name = "label-core"
+description = "Catalogue de filaments, charte graphique et rendu des étiquettes (SVG, PDF, PNG)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+ttf-parser = "0.25"
+resvg = { version = "0.45", default-features = false }
+svg2pdf = { version = "0.13", default-features = false }
+pdf-writer = "0.12"
