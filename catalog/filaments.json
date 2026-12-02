@@ -1,0 +1,3935 @@
+{
+  "schema_version": 1,
+  "brands": [
+    {
+      "name": "Bambu Lab",
+      "materials": [
+        {
+          "name": "ABS",
+          "family": "ABS",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 240,
+            "max": 280
+          },
+          "drying": {
+            "temp": "75–85",
+            "hours": "8"
+          },
+          "bambu_id": "GFB00",
+          "colors": [
+            {
+              "code": "40100",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40101",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40102",
+              "name": "Argenté",
+              "name_en": "Silver",
+              "hex": [
+                "#87909A"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40200",
+              "name": "Rouge",
+              "name_en": "Red",
+              "hex": [
+                "#D32941"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40300",
+              "name": "Orange",
+              "name_en": "Orange",
+              "hex": [
+                "#FF6A13"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40400",
+              "name": "Jaune",
+              "name_en": "Yellow",
+              "hex": [
+                "#FCE900"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40401",
+              "name": "Beige",
+              "name_en": "Beige",
+              "hex": [
+                "#DFD1A7"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40402",
+              "name": "Jaune mandarine",
+              "name_en": "Tangerine Yellow",
+              "hex": [
+                "#FFC72C"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40500",
+              "name": "Vert bambou",
+              "name_en": "Bambu Green",
+              "hex": [
+                "#00AE42"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40501",
+              "name": "Menthe",
+              "name_en": "Mint",
+              "hex": [
+                "#7AE1BF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40502",
+              "name": "Olive",
+              "name_en": "Olive",
+              "hex": [
+                "#789D4A"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40600",
+              "name": "Bleu",
+              "name_en": "Blue",
+              "hex": [
+                "#0A2CA5"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40601",
+              "name": "Bleu azur",
+              "name_en": "Azure",
+              "hex": [
+                "#489FDF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40602",
+              "name": "Bleu marine",
+              "name_en": "Navy Blue",
+              "hex": [
+                "#0C2340"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40700",
+              "name": "Violet",
+              "name_en": "Purple",
+              "hex": [
+                "#AF1685"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "40701",
+              "name": "Lavande",
+              "name_en": "Lavender",
+              "hex": [
+                "#7248BD"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "ABS-GF",
+          "family": "ABS",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 240,
+            "max": 280
+          },
+          "drying": {
+            "temp": "75–85",
+            "hours": "8"
+          },
+          "bambu_id": "GFB50",
+          "notes": "séchage déduit de ABS",
+          "colors": [
+            {
+              "code": "41100",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "41101",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "41102",
+              "name": "Gris",
+              "name_en": "Gray",
+              "hex": [
+                "#C6C6C6"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "41200",
+              "name": "Rouge",
+              "name_en": "Red",
+              "hex": [
+                "#E83100"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "41300",
+              "name": "Orange",
+              "name_en": "Orange",
+              "hex": [
+                "#F48438"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "41400",
+              "name": "Jaune",
+              "name_en": "Yellow",
+              "hex": [
+                "#FFE133"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "41500",
+              "name": "Vert",
+              "name_en": "Green",
+              "hex": [
+                "#61BF36"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "41600",
+              "name": "Bleu",
+              "name_en": "Blue",
+              "hex": [
+                "#0C3B95"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "ASA",
+          "family": "ASA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 240,
+            "max": 280
+          },
+          "drying": {
+            "temp": "75–85",
+            "hours": "8"
+          },
+          "bambu_id": "GFB01",
+          "colors": [
+            {
+              "code": "45100",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#FFFAF2"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "45101",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "45102",
+              "name": "Gris",
+              "name_en": "Gray",
+              "hex": [
+                "#8A949E"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "45200",
+              "name": "Rouge",
+              "name_en": "Red",
+              "hex": [
+                "#E02928"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "45500",
+              "name": "Vert",
+              "name_en": "Green",
+              "hex": [
+                "#00A6A0"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "45600",
+              "name": "Bleu",
+              "name_en": "Blue",
+              "hex": [
+                "#2140B4"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "ASA Aero",
+          "family": "ASA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 240,
+            "max": 280
+          },
+          "drying": {
+            "temp": "80",
+            "hours": "8"
+          },
+          "bambu_id": "GFB02",
+          "colors": [
+            {
+              "code": "46100",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#F5F1DD"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "ASA-CF",
+          "family": "ASA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 250,
+            "max": 280
+          },
+          "drying": {
+            "temp": "75–85",
+            "hours": "8"
+          },
+          "bambu_id": "GFB51",
+          "notes": "séchage déduit de ASA",
+          "colors": [
+            {
+              "code": "46101",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PA6-GF",
+          "family": "PA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 260,
+            "max": 300
+          },
+          "drying": {
+            "temp": "75–85",
+            "hours": "8–12"
+          },
+          "bambu_id": "GFN08",
+          "colors": [
+            {
+              "code": "72102",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#EAEAE4"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "72103",
+              "name": "Gris",
+              "name_en": "Gray",
+              "hex": [
+                "#353533"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "72104",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "72200",
+              "name": "Orange",
+              "name_en": "Orange",
+              "hex": [
+                "#FF4800"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "72400",
+              "name": "Jaune",
+              "name_en": "Yellow",
+              "hex": [
+                "#FFCE00"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "72500",
+              "name": "Citron vert",
+              "name_en": "Lime",
+              "hex": [
+                "#C5ED48"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "72600",
+              "name": "Bleu",
+              "name_en": "Blue",
+              "hex": [
+                "#75AED8"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "72800",
+              "name": "Marron",
+              "name_en": "Brown",
+              "hex": [
+                "#5B492F"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PA6-CF",
+          "family": "PA-CF",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 260,
+            "max": 300
+          },
+          "drying": {
+            "temp": "75–85",
+            "hours": "8–12"
+          },
+          "bambu_id": "GFN05",
+          "colors": [
+            {
+              "code": "72100",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PAHT-CF",
+          "family": "PAHT",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 260,
+            "max": 300
+          },
+          "drying": {
+            "temp": "75–85",
+            "hours": "8–12"
+          },
+          "bambu_id": "GFN04",
+          "colors": [
+            {
+              "code": "70100",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PC",
+          "family": "PC",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 260,
+            "max": 290
+          },
+          "drying": {
+            "temp": "75–85",
+            "hours": "8"
+          },
+          "bambu_id": "GFC00",
+          "colors": [
+            {
+              "code": "60100",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "60101",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "60102",
+              "name": "Noir transparent",
+              "name_en": "Clear Black",
+              "hex": [
+                "#686865"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "60103",
+              "name": "Transparent",
+              "name_en": "Transparent",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PC FR",
+          "family": "PC",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 260,
+            "max": 290
+          },
+          "drying": {
+            "temp": "75–85",
+            "hours": "8"
+          },
+          "bambu_id": "GFC01",
+          "colors": [
+            {
+              "code": "63100",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "63101",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "63102",
+              "name": "Gris",
+              "name_en": "Gray",
+              "hex": [
+                "#A8A8AA"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PET-CF",
+          "family": "PET-CF",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 260,
+            "max": 290
+          },
+          "drying": {
+            "temp": "75–85",
+            "hours": "8–12"
+          },
+          "bambu_id": "GFT01",
+          "colors": [
+            {
+              "code": "71100",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PETG Basic",
+          "family": "PETG",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 230,
+            "max": 270
+          },
+          "drying": {
+            "temp": "60–70",
+            "hours": "8"
+          },
+          "bambu_id": "GFG00",
+          "colors": [
+            {
+              "code": "30105",
+              "name": "Black",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30106",
+              "name": "White",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30107",
+              "name": "Gray",
+              "name_en": "Gray",
+              "hex": [
+                "#7F7E83"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30108",
+              "name": "Misty Blue",
+              "name_en": "Misty Blue",
+              "hex": [
+                "#688197"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30201",
+              "name": "Red",
+              "name_en": "Red",
+              "hex": [
+                "#D6001C"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30301",
+              "name": "Orange",
+              "name_en": "Orange",
+              "hex": [
+                "#FF671F"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30402",
+              "name": "Yellow",
+              "name_en": "Yellow",
+              "hex": [
+                "#FCE300"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30403",
+              "name": "Dark Beige",
+              "name_en": "Dark Beige",
+              "hex": [
+                "#DBC8B6"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30404",
+              "name": "Sunflower Yellow",
+              "name_en": "Sunflower Yellow",
+              "hex": [
+                "#FFB81C"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30502",
+              "name": "Green",
+              "name_en": "Green",
+              "hex": [
+                "#009639"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30503",
+              "name": "Pine Green",
+              "name_en": "Pine Green",
+              "hex": [
+                "#034638"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30504",
+              "name": "Bright Green",
+              "name_en": "Bright Green",
+              "hex": [
+                "#97D700"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30603",
+              "name": "Reflex Blue",
+              "name_en": "Reflex Blue",
+              "hex": [
+                "#001489"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30604",
+              "name": "Navy Blue",
+              "name_en": "Navy Blue",
+              "hex": [
+                "#0086D6"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30701",
+              "name": "Purple",
+              "name_en": "Purple",
+              "hex": [
+                "#8A75D1"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30702",
+              "name": "Hot Pink",
+              "name_en": "Hot Pink",
+              "hex": [
+                "#F277C6"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "30800",
+              "name": "Dark Brown",
+              "name_en": "Dark Brown",
+              "hex": [
+                "#4F2C1D"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PETG HF",
+          "family": "PETG",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 230,
+            "max": 270
+          },
+          "drying": {
+            "temp": "60–70",
+            "hours": "8"
+          },
+          "bambu_id": "GFG02",
+          "colors": [
+            {
+              "code": "33100",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "33101",
+              "name": "Gris",
+              "name_en": "Gray",
+              "hex": [
+                "#ADB1B2"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "33102",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "33103",
+              "name": "Gris foncé",
+              "name_en": "Dark Gray",
+              "hex": [
+                "#515151"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "33200",
+              "name": "Rouge",
+              "name_en": "Red",
+              "hex": [
+                "#BC0900"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "33300",
+              "name": "Orange",
+              "name_en": "Orange",
+              "hex": [
+                "#F75403"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "33400",
+              "name": "Jaune",
+              "name_en": "Yellow",
+              "hex": [
+                "#FFD00B"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "33401",
+              "name": "Crème",
+              "name_en": "Cream",
+              "hex": [
+                "#F9DFB9"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "33500",
+              "name": "Vert",
+              "name_en": "Green",
+              "hex": [
+                "#00AE42"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "33501",
+              "name": "Vert citron",
+              "name_en": "Lime Green",
+              "hex": [
+                "#6EE53C"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "33502",
+              "name": "Vert forêt",
+              "name_en": "Forest Green",
+              "hex": [
+                "#39541A"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "33600",
+              "name": "Bleu",
+              "name_en": "Blue",
+              "hex": [
+                "#002E96"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "33601",
+              "name": "Bleu lac",
+              "name_en": "Lake Blue",
+              "hex": [
+                "#1F79E5"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "33801",
+              "name": "Marron cacahuète",
+              "name_en": "Peanut Brown",
+              "hex": [
+                "#875718"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PETG Matte",
+          "family": "PETG",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 230,
+            "max": 270
+          },
+          "drying": {
+            "temp": "60–70",
+            "hours": "8"
+          },
+          "bambu_id": "GFG03",
+          "colors": [
+            {
+              "code": "35100",
+              "name": "White",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35101",
+              "name": "Black",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35102",
+              "name": "Gray",
+              "name_en": "Gray",
+              "hex": [
+                "#7F7E83"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35200",
+              "name": "Red",
+              "name_en": "Red",
+              "hex": [
+                "#D6001C"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35300",
+              "name": "Orange",
+              "name_en": "Orange",
+              "hex": [
+                "#FF671F"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35400",
+              "name": "Yellow",
+              "name_en": "Yellow",
+              "hex": [
+                "#FFD100"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35500",
+              "name": "Lime",
+              "name_en": "Lime",
+              "hex": [
+                "#C0DF16"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35501",
+              "name": "Avocado Green",
+              "name_en": "Avocado Green",
+              "hex": [
+                "#BCE194"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35600",
+              "name": "Baby Blue",
+              "name_en": "Baby Blue",
+              "hex": [
+                "#B9D9EB"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35601",
+              "name": "Cyan",
+              "name_en": "Cyan",
+              "hex": [
+                "#00A9E0"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35602",
+              "name": "Dark Blue",
+              "name_en": "Dark Blue",
+              "hex": [
+                "#003087"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35603",
+              "name": "Turquoise",
+              "name_en": "Turquoise",
+              "hex": [
+                "#00C7B1"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35700",
+              "name": "Pink",
+              "name_en": "Pink",
+              "hex": [
+                "#FABBCB"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35701",
+              "name": "Rose Beige",
+              "name_en": "Rose Beige",
+              "hex": [
+                "#F0BDA5"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35702",
+              "name": "Violet",
+              "name_en": "Violet",
+              "hex": [
+                "#A7A4E0"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35703",
+              "name": "Hot Pink",
+              "name_en": "Hot Pink",
+              "hex": [
+                "#EF4A81"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "35801",
+              "name": "Caramel",
+              "name_en": "Caramel",
+              "hex": [
+                "#BF9474"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PETG Translucent",
+          "family": "PETG",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 230,
+            "max": 270
+          },
+          "drying": {
+            "temp": "60–70",
+            "hours": "8"
+          },
+          "bambu_id": "GFG01",
+          "colors": [
+            {
+              "code": "32100",
+              "name": "Gris translucide",
+              "name_en": "Translucent Gray",
+              "hex": [
+                "#8E8E8E"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "32101",
+              "name": "Transparent",
+              "name_en": "Clear",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "32200",
+              "name": "Rose translucide",
+              "name_en": "Translucent Pink",
+              "hex": [
+                "#F9C1BD"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "32300",
+              "name": "Orange translucide",
+              "name_en": "Translucent Orange",
+              "hex": [
+                "#FF911A"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "32500",
+              "name": "Olive translucide",
+              "name_en": "Translucent Olive",
+              "hex": [
+                "#748C45"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "32501",
+              "name": "Bleu sarcelle translucide",
+              "name_en": "Translucent Teal",
+              "hex": [
+                "#77EDD7"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "32600",
+              "name": "Bleu clair translucide",
+              "name_en": "Translucent Light Blue",
+              "hex": [
+                "#61B0FF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "32700",
+              "name": "Violet translucide",
+              "name_en": "Translucent Purple",
+              "hex": [
+                "#D6ABFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "32800",
+              "name": "Marron translucide",
+              "name_en": "Translucent Brown",
+              "hex": [
+                "#C9A381"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PETG-CF",
+          "family": "PETG-CF",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 240,
+            "max": 270
+          },
+          "drying": {
+            "temp": "60–70",
+            "hours": "8"
+          },
+          "bambu_id": "GFG50",
+          "colors": [
+            {
+              "code": "31100",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "31101",
+              "name": "Gris titane",
+              "name_en": "Titan Gray",
+              "hex": [
+                "#565656"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "31200",
+              "name": "Rouge brique",
+              "name_en": "Brick Red",
+              "hex": [
+                "#9F332A"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "31500",
+              "name": "Vert malachite",
+              "name_en": "Malachite Green",
+              "hex": [
+                "#16B08E"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "31600",
+              "name": "Bleu indigo",
+              "name_en": "Indigo Blue",
+              "hex": [
+                "#324585"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "31700",
+              "name": "Violet pourpre",
+              "name_en": "Violet Purple",
+              "hex": [
+                "#583061"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Aero",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 210,
+            "max": 260
+          },
+          "drying": {
+            "temp": "55",
+            "hours": "8"
+          },
+          "bambu_id": "GFA11",
+          "colors": [
+            {
+              "code": "14102",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "14103",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "14104",
+              "name": "Gris",
+              "name_en": "Gray",
+              "hex": [
+                "#CDCECA"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Basic",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA00",
+          "colors": [
+            {
+              "code": "10100",
+              "name": "Blanc de jade",
+              "name_en": "Jade White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10101",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10102",
+              "name": "Argenté",
+              "name_en": "Silver",
+              "hex": [
+                "#A6A9AA"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10103",
+              "name": "Gris",
+              "name_en": "Gray",
+              "hex": [
+                "#8E9089"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10104",
+              "name": "Gris clair",
+              "name_en": "Light Gray",
+              "hex": [
+                "#D1D3D5"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10105",
+              "name": "Gris foncé",
+              "name_en": "Dark Gray",
+              "hex": [
+                "#545454"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10200",
+              "name": "Rouge",
+              "name_en": "Red",
+              "hex": [
+                "#C12E1F"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10201",
+              "name": "Beige",
+              "name_en": "Beige",
+              "hex": [
+                "#F7E6DE"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10202",
+              "name": "Magenta",
+              "name_en": "Magenta",
+              "hex": [
+                "#EC008C"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10203",
+              "name": "Rose",
+              "name_en": "Pink",
+              "hex": [
+                "#F55A74"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10204",
+              "name": "Rose vif",
+              "name_en": "Hot Pink",
+              "hex": [
+                "#F5547C"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10205",
+              "name": "Rouge marron",
+              "name_en": "Maroon Red",
+              "hex": [
+                "#9D2235"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10300",
+              "name": "Orange",
+              "name_en": "Orange",
+              "hex": [
+                "#FF6A13"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10301",
+              "name": "Orange citrouille",
+              "name_en": "Pumpkin Orange",
+              "hex": [
+                "#FF9016"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10400",
+              "name": "Jaune",
+              "name_en": "Yellow",
+              "hex": [
+                "#F4EE2A"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10401",
+              "name": "Doré",
+              "name_en": "Gold",
+              "hex": [
+                "#E4BD68"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10402",
+              "name": "Jaune tournesol",
+              "name_en": "Sunflower Yellow",
+              "hex": [
+                "#FEC600"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10501",
+              "name": "Vert bambou",
+              "name_en": "Bambu Green",
+              "hex": [
+                "#00AE42"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10502",
+              "name": "Vert gui",
+              "name_en": "Mistletoe Green",
+              "hex": [
+                "#3F8E43"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10503",
+              "name": "Vert vif",
+              "name_en": "Bright Green",
+              "hex": [
+                "#BECF00"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10601",
+              "name": "Bleu",
+              "name_en": "Blue",
+              "hex": [
+                "#0A2989"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10602",
+              "name": "Bleu gris",
+              "name_en": "Blue Gray",
+              "hex": [
+                "#5B6579"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10603",
+              "name": "Cyan",
+              "name_en": "Cyan",
+              "hex": [
+                "#0086D6"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10604",
+              "name": "Bleu cobalt",
+              "name_en": "Cobalt Blue",
+              "hex": [
+                "#0056B8"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10605",
+              "name": "Turquoise",
+              "name_en": "Turquoise",
+              "hex": [
+                "#00B1B7"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10700",
+              "name": "Violet",
+              "name_en": "Purple",
+              "hex": [
+                "#5E43B7"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10701",
+              "name": "Violet indigo",
+              "name_en": "Indigo Purple",
+              "hex": [
+                "#482960"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10800",
+              "name": "Marron",
+              "name_en": "Brown",
+              "hex": [
+                "#9D432C"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10801",
+              "name": "Bronze",
+              "name_en": "Bronze",
+              "hex": [
+                "#847D48"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10802",
+              "name": "Marron cacao",
+              "name_en": "Cocoa Brown",
+              "hex": [
+                "#6F5034"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "10900",
+              "name": "Murmure arctique",
+              "name_en": "Arctic Whisper",
+              "hex": [
+                "#9CDBD9",
+                "#FFFFFF"
+              ],
+              "finish": "dégradé"
+            },
+            {
+              "code": "10901",
+              "name": "Brise solaire",
+              "name_en": "Solar Breeze",
+              "hex": [
+                "#E94B3C",
+                "#FFFFFF"
+              ],
+              "finish": "dégradé"
+            },
+            {
+              "code": "10902",
+              "name": "Océan à Prairie",
+              "name_en": "Ocean to Meadow",
+              "hex": [
+                "#307FE2",
+                "#54FF9B"
+              ],
+              "finish": "dégradé"
+            },
+            {
+              "code": "10903",
+              "name": "Agrume rose",
+              "name_en": "Pink Citrus",
+              "hex": [
+                "#F78F77",
+                "#E4505A"
+              ],
+              "finish": "dégradé"
+            },
+            {
+              "code": "10904",
+              "name": "Menthe citron vert",
+              "name_en": "Mint Lime",
+              "hex": [
+                "#B6FF43",
+                "#4EC939"
+              ],
+              "finish": "dégradé"
+            },
+            {
+              "code": "10905",
+              "name": "Chewing-gum myrtilles",
+              "name_en": "Blueberry Bubblegum",
+              "hex": [
+                "#6FCAEF",
+                "#8573DD"
+              ],
+              "finish": "dégradé"
+            },
+            {
+              "code": "10906",
+              "name": "Éclat crépusculaire",
+              "name_en": "Dusk Glare",
+              "hex": [
+                "#CE4406",
+                "#ED9558"
+              ],
+              "finish": "dégradé"
+            },
+            {
+              "code": "10907",
+              "name": "Nuage de barbe à papa",
+              "name_en": "Cotton Candy Cloud",
+              "hex": [
+                "#E7C1D5",
+                "#8EC9E9"
+              ],
+              "finish": "dégradé"
+            }
+          ]
+        },
+        {
+          "name": "PLA Dynamic",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA13",
+          "notes": "séchage déduit de PLA Basic",
+          "colors": [
+            {
+              "code": "15100",
+              "name": "Changement de couleur UV - Blanc à corail",
+              "name_en": "UV Color Changing - White to Coral",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Galaxy",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA15",
+          "notes": "séchage déduit de PLA Basic",
+          "colors": [
+            {
+              "code": "13203",
+              "name": "Marron",
+              "name_en": "Brown",
+              "hex": [
+                "#684A43"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13503",
+              "name": "Vert",
+              "name_en": "Green",
+              "hex": [
+                "#3B665E"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13504",
+              "name": "Nébuleuse",
+              "name_en": "Nebulae",
+              "hex": [
+                "#424379"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13602",
+              "name": "Violet",
+              "name_en": "Purple",
+              "hex": [
+                "#594177"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Glow",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA12",
+          "notes": "séchage déduit de PLA Basic",
+          "colors": [
+            {
+              "code": "15200",
+              "name": "Rose éclatant",
+              "name_en": "Glow Pink",
+              "hex": [
+                "#F17B8F"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "15300",
+              "name": "Orange éclatant",
+              "name_en": "Glow Orange",
+              "hex": [
+                "#FF9D5B"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "15400",
+              "name": "Jaune éclatant",
+              "name_en": "Glow Yellow",
+              "hex": [
+                "#F8FF80"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "15500",
+              "name": "Vert éclatant",
+              "name_en": "Glow Green",
+              "hex": [
+                "#A1FFAC"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "15600",
+              "name": "Bleu éclatant",
+              "name_en": "Glow Blue",
+              "hex": [
+                "#7AC0E9"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Lite",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA18",
+          "notes": "séchage déduit de PLA Basic",
+          "colors": [
+            {
+              "code": "16100",
+              "name": "Black",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "16101",
+              "name": "Gris",
+              "name_en": "Gray",
+              "hex": [
+                "#999D9D"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "16102",
+              "name": "Dark Gray",
+              "name_en": "Dark Gray",
+              "hex": [
+                "#8C8B8C"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "16103",
+              "name": "White",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "16200",
+              "name": "Red",
+              "name_en": "Red",
+              "hex": [
+                "#C6001A"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "16301",
+              "name": "Orange",
+              "name_en": "Orange",
+              "hex": [
+                "#FF671F"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "16400",
+              "name": "Yellow",
+              "name_en": "Yellow",
+              "hex": [
+                "#EFE255"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "16401",
+              "name": "Sunflower Yellow",
+              "name_en": "Sunflower Yellow",
+              "hex": [
+                "#FFB549"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "16501",
+              "name": "Green",
+              "name_en": "Green",
+              "hex": [
+                "#00BB31"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "16600",
+              "name": "Cyan",
+              "name_en": "Cyan",
+              "hex": [
+                "#4DAFDA"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "16601",
+              "name": "Blue",
+              "name_en": "Blue",
+              "hex": [
+                "#004EA8"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "16700",
+              "name": "Matte Beige",
+              "name_en": "Matte Beige",
+              "hex": [
+                "#ECC3B2"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "16800",
+              "name": "Cocoa Brown",
+              "name_en": "Cocoa Brown",
+              "hex": [
+                "#745335"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Marble",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA07",
+          "notes": "séchage déduit de PLA Basic",
+          "colors": [
+            {
+              "code": "13103",
+              "name": "Marbre blanc",
+              "name_en": "White Marble",
+              "hex": [
+                "#F7F3F0"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13201",
+              "name": "Granit rouge",
+              "name_en": "Red Granite",
+              "hex": [
+                "#AD4E38"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Matte",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA01",
+          "colors": [
+            {
+              "code": "11100",
+              "name": "Blanc ivoire",
+              "name_en": "Ivory White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11101",
+              "name": "Anthracite",
+              "name_en": "Charcoal",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11102",
+              "name": "Gris cendré",
+              "name_en": "Ash Gray",
+              "hex": [
+                "#9B9EA0"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11103",
+              "name": "Blanc os",
+              "name_en": "Bone White",
+              "hex": [
+                "#CBC6B8"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11104",
+              "name": "Gris nardo",
+              "name_en": "Nardo Gray",
+              "hex": [
+                "#757575"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11200",
+              "name": "Rouge écarlate",
+              "name_en": "Scarlet Red",
+              "hex": [
+                "#DE4343"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11201",
+              "name": "Rose sakura",
+              "name_en": "Sakura Pink",
+              "hex": [
+                "#E8AFCF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11202",
+              "name": "Rouge foncé",
+              "name_en": "Dark Red",
+              "hex": [
+                "#BB3D43"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11203",
+              "name": "Terre cuite",
+              "name_en": "Terracotta",
+              "hex": [
+                "#B15533"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11204",
+              "name": "Prune",
+              "name_en": "Plum",
+              "hex": [
+                "#950051"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11300",
+              "name": "Mandarine",
+              "name_en": "Mandarin Orange",
+              "hex": [
+                "#F99963"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11400",
+              "name": "Jaune citron",
+              "name_en": "Lemon Yellow",
+              "hex": [
+                "#F7D959"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11401",
+              "name": "Brun clair du désert",
+              "name_en": "Desert Tan",
+              "hex": [
+                "#E8DBB7"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11500",
+              "name": "Vert herbacé",
+              "name_en": "Grass Green",
+              "hex": [
+                "#61C680"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11501",
+              "name": "Vert foncé",
+              "name_en": "Dark Green",
+              "hex": [
+                "#68724D"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11502",
+              "name": "Vert pomme",
+              "name_en": "Apple Green",
+              "hex": [
+                "#C2E189"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11600",
+              "name": "Bleu marine",
+              "name_en": "Marine Blue",
+              "hex": [
+                "#0078BF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11601",
+              "name": "Bleu glacier",
+              "name_en": "Ice Blue",
+              "hex": [
+                "#A3D8E1"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11602",
+              "name": "Bleu foncé",
+              "name_en": "Dark Blue",
+              "hex": [
+                "#042F56"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11603",
+              "name": "Bleu ciel",
+              "name_en": "Sky Blue",
+              "hex": [
+                "#56B7E6"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11700",
+              "name": "Violet lilas",
+              "name_en": "Lilac Purple",
+              "hex": [
+                "#AE96D4"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11800",
+              "name": "Marron latte",
+              "name_en": "Latte Brown",
+              "hex": [
+                "#D3B7A7"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11801",
+              "name": "Marron foncé",
+              "name_en": "Dark Brown",
+              "hex": [
+                "#7D6556"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11802",
+              "name": "Chocolat noir",
+              "name_en": "Dark Chocolate",
+              "hex": [
+                "#4D3324"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "11803",
+              "name": "Caramel",
+              "name_en": "Caramel",
+              "hex": [
+                "#AE835B"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Metal",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA02",
+          "notes": "séchage déduit de PLA Basic",
+          "colors": [
+            {
+              "code": "13100",
+              "name": "Iron Gray Metallic",
+              "name_en": "Iron Gray Metallic",
+              "hex": [
+                "#43403D"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13400",
+              "name": "Iridium Gold Metallic",
+              "name_en": "Iridium Gold Metallic",
+              "hex": [
+                "#B39B84"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13500",
+              "name": "Oxide Green Metallic",
+              "name_en": "Oxide Green Metallic",
+              "hex": [
+                "#1D7C6A"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13600",
+              "name": "Cobalt Blue Metallic",
+              "name_en": "Cobalt Blue Metallic",
+              "hex": [
+                "#39699E"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13800",
+              "name": "Copper Brown Metallic",
+              "name_en": "Copper Brown Metallic",
+              "hex": [
+                "#AA6443"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Palette",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA20",
+          "notes": "séchage déduit de PLA Basic",
+          "colors": [
+            {
+              "code": "18100",
+              "name": "White",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "18101",
+              "name": "Key",
+              "name_en": "Key",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "18200",
+              "name": "Magenta",
+              "name_en": "Magenta",
+              "hex": [
+                "#E24585"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "18400",
+              "name": "Yellow",
+              "name_en": "Yellow",
+              "hex": [
+                "#FCE300"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "18600",
+              "name": "Cyan",
+              "name_en": "Cyan",
+              "hex": [
+                "#0090DA"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Pure",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 220
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA19",
+          "notes": "séchage déduit de PLA Basic",
+          "colors": [
+            {
+              "code": "17100",
+              "name": "Pure White",
+              "name_en": "Pure White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "17101",
+              "name": "Absolute Black",
+              "name_en": "Absolute Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "17200",
+              "name": "Milky Pink",
+              "name_en": "Milky Pink",
+              "hex": [
+                "#F7CED7"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "17300",
+              "name": "Apricot",
+              "name_en": "Apricot",
+              "hex": [
+                "#FFB673"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "17600",
+              "name": "Baby Blue",
+              "name_en": "Baby Blue",
+              "hex": [
+                "#A4DBE8"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Silk",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA05",
+          "colors": [
+            {
+              "code": "13104",
+              "name": "Argenté",
+              "name_en": "Silver",
+              "hex": [
+                "#EAECEB"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13105",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13202",
+              "name": "Rose",
+              "name_en": "Pink",
+              "hex": [
+                "#EEB1C1"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13300",
+              "name": "Cuivre",
+              "name_en": "Copper",
+              "hex": [
+                "#5E4B3C"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13401",
+              "name": "Doré",
+              "name_en": "Gold",
+              "hex": [
+                "#E5B03D"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13502",
+              "name": "Vert",
+              "name_en": "Green",
+              "hex": [
+                "#4CE4A0"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13601",
+              "name": "Bleu",
+              "name_en": "Blue",
+              "hex": [
+                "#147BD1"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13701",
+              "name": "Violet",
+              "name_en": "Purple",
+              "hex": [
+                "#854CE4"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13901",
+              "name": "Rose doré",
+              "name_en": "Gilded Rose",
+              "hex": [
+                "#FF9425",
+                "#C16784"
+              ],
+              "finish": "multicolore"
+            },
+            {
+              "code": "13902",
+              "name": "Feu de minuit",
+              "name_en": "Midnight Blaze",
+              "hex": [
+                "#0047BB",
+                "#7D1B49"
+              ],
+              "finish": "multicolore"
+            },
+            {
+              "code": "13903",
+              "name": "Ville de Néon",
+              "name_en": "Neon City",
+              "hex": [
+                "#0047BB",
+                "#BB22A3"
+              ],
+              "finish": "multicolore"
+            },
+            {
+              "code": "13904",
+              "name": "Hawaï bleu",
+              "name_en": "Blue Hawaii",
+              "hex": [
+                "#418FDE",
+                "#70C884"
+              ],
+              "finish": "multicolore"
+            },
+            {
+              "code": "13905",
+              "name": "Éclipse de velours (Noir-Rouge)",
+              "name_en": "Velvet Eclipse (Black-Red)",
+              "hex": [
+                "#000000",
+                "#A34342"
+              ],
+              "finish": "multicolore"
+            },
+            {
+              "code": "13906",
+              "name": "South Beach",
+              "name_en": "South Beach",
+              "hex": [
+                "#F772A4",
+                "#00918B"
+              ],
+              "finish": "dégradé"
+            },
+            {
+              "code": "13909",
+              "name": "Aurora Purple",
+              "name_en": "Aurora Purple",
+              "hex": [
+                "#7F3696",
+                "#006EC9"
+              ],
+              "finish": "dégradé"
+            },
+            {
+              "code": "13912",
+              "name": "Dawn Radiance",
+              "name_en": "Dawn Radiance",
+              "hex": [
+                "#EC984C",
+                "#6CD4BC",
+                "#A66EB9",
+                "#D87694"
+              ],
+              "finish": "dégradé"
+            },
+            {
+              "code": "13913",
+              "name": "Mystic Magenta",
+              "name_en": "Mystic Magenta",
+              "hex": [
+                "#720062",
+                "#3A913F"
+              ],
+              "finish": "multicolore"
+            },
+            {
+              "code": "13916",
+              "name": "Phantom Blue",
+              "name_en": "Phantom Blue",
+              "hex": [
+                "#00629B",
+                "#000000"
+              ],
+              "finish": "multicolore"
+            }
+          ]
+        },
+        {
+          "name": "PLA Silk+",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA06",
+          "colors": [
+            {
+              "code": "13108",
+              "name": "Gris titane",
+              "name_en": "Titan Gray",
+              "hex": [
+                "#5F6367"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13109",
+              "name": "Argenté",
+              "name_en": "Silver",
+              "hex": [
+                "#C8C8C8"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13110",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13205",
+              "name": "Rouge bonbon",
+              "name_en": "Candy Red",
+              "hex": [
+                "#D02727"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13206",
+              "name": "Doré rose",
+              "name_en": "Rose Gold",
+              "hex": [
+                "#BA9594"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13207",
+              "name": "Rose",
+              "name_en": "Pink",
+              "hex": [
+                "#F7ADA6"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13404",
+              "name": "Champagne",
+              "name_en": "Champagne",
+              "hex": [
+                "#F3CFB2"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13405",
+              "name": "Doré",
+              "name_en": "Gold",
+              "hex": [
+                "#F4A925"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13506",
+              "name": "Vert bonbon",
+              "name_en": "Candy Green",
+              "hex": [
+                "#018814"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13507",
+              "name": "Menthe",
+              "name_en": "Mint",
+              "hex": [
+                "#96DCB9"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13603",
+              "name": "Bleu layette",
+              "name_en": "Baby Blue",
+              "hex": [
+                "#A8C6EE"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13604",
+              "name": "Bleu",
+              "name_en": "Blue",
+              "hex": [
+                "#008BDA"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13702",
+              "name": "Violet",
+              "name_en": "Purple",
+              "hex": [
+                "#8671CB"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Sparkle",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA08",
+          "notes": "séchage déduit de PLA Basic",
+          "colors": [
+            {
+              "code": "13101",
+              "name": "Onyx noir scintillant",
+              "name_en": "Onyx Black Sparkle",
+              "hex": [
+                "#2D2B28"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13102",
+              "name": "Gris ardoise scintillant",
+              "name_en": "Slate Gray Sparkle",
+              "hex": [
+                "#8E9089"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13200",
+              "name": "Pourpre scintillant",
+              "name_en": "Crimson Red Sparkle",
+              "hex": [
+                "#792B36"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13402",
+              "name": "Doré classique scintillant",
+              "name_en": "Classic Gold Sparkle",
+              "hex": [
+                "#CEA629"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13501",
+              "name": "Vert alpin scintillant",
+              "name_en": "Alpine Green Sparkle",
+              "hex": [
+                "#3F5443"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13700",
+              "name": "Violet royal scintillant",
+              "name_en": "Royal Purple Sparkle",
+              "hex": [
+                "#483D8B"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Tough",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA09",
+          "notes": "séchage déduit de PLA Basic",
+          "colors": [
+            {
+              "code": "12100",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#F9F7F4"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12101",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#25282A"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12102",
+              "name": "Gris",
+              "name_en": "Gray",
+              "hex": [
+                "#515A6C"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12103",
+              "name": "Argenté",
+              "name_en": "Silver",
+              "hex": [
+                "#898D8D"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12200",
+              "name": "Rouge vermillon",
+              "name_en": "Vermilion Red",
+              "hex": [
+                "#DD3C22"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12300",
+              "name": "Orange",
+              "name_en": "Orange",
+              "hex": [
+                "#FF7F41"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12400",
+              "name": "Jaune",
+              "name_en": "Yellow",
+              "hex": [
+                "#FEDB00"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12500",
+              "name": "Vert pin",
+              "name_en": "Pine Green",
+              "hex": [
+                "#00482B"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12600",
+              "name": "Bleu clair",
+              "name_en": "Light Blue",
+              "hex": [
+                "#0085AD"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12700",
+              "name": "Bleu lavande",
+              "name_en": "Lavender Blue",
+              "hex": [
+                "#6667AB"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Tough+",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 220,
+            "max": 250
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA10",
+          "notes": "séchage déduit de PLA Basic",
+          "colors": [
+            {
+              "code": "12104",
+              "name": "Black",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12105",
+              "name": "Gray",
+              "name_en": "Gray",
+              "hex": [
+                "#AFB1AE"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12106",
+              "name": "Silver",
+              "name_en": "Silver",
+              "hex": [
+                "#959698"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12107",
+              "name": "White",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12301",
+              "name": "Orange",
+              "name_en": "Orange",
+              "hex": [
+                "#DC3A27"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12401",
+              "name": "Yellow",
+              "name_en": "Yellow",
+              "hex": [
+                "#F4D53F"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "12601",
+              "name": "Cyan",
+              "name_en": "Cyan",
+              "hex": [
+                "#009BD8"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Translucent",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50",
+            "hours": "8"
+          },
+          "bambu_id": "GFA17",
+          "notes": "séchage déduit de PLA Basic",
+          "colors": [
+            {
+              "code": "13210",
+              "name": "Red",
+              "name_en": "Red",
+              "hex": [
+                "#B50011"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13211",
+              "name": "Cherry Pink",
+              "name_en": "Cherry Pink",
+              "hex": [
+                "#F5B6CD"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13301",
+              "name": "Orange",
+              "name_en": "Orange",
+              "hex": [
+                "#F74E02"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13410",
+              "name": "Mellow Yellow",
+              "name_en": "Mellow Yellow",
+              "hex": [
+                "#F5DBAB"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13510",
+              "name": "Light Jade",
+              "name_en": "Light Jade",
+              "hex": [
+                "#96D8AF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13610",
+              "name": "Ice Blue",
+              "name_en": "Ice Blue",
+              "hex": [
+                "#B8CDE9"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13611",
+              "name": "Blue",
+              "name_en": "Blue",
+              "hex": [
+                "#0047BB"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13612",
+              "name": "Teal",
+              "name_en": "Teal",
+              "hex": [
+                "#009FA1"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13710",
+              "name": "Purple",
+              "name_en": "Purple",
+              "hex": [
+                "#8344B0"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13711",
+              "name": "Lavender",
+              "name_en": "Lavender",
+              "hex": [
+                "#B8ACD6"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA Wood",
+          "family": "PLA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "55–65",
+            "hours": "8"
+          },
+          "bambu_id": "GFA16",
+          "colors": [
+            {
+              "code": "13106",
+              "name": "Chêne blanc",
+              "name_en": "White Oak",
+              "hex": [
+                "#D6CCA3"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13107",
+              "name": "Noyer noir",
+              "name_en": "Black Walnut",
+              "hex": [
+                "#4F3F24"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13204",
+              "name": "Palissandre",
+              "name_en": "Rosewood",
+              "hex": [
+                "#4C241C"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13403",
+              "name": "Jaune ocre",
+              "name_en": "Ochre Yellow",
+              "hex": [
+                "#C98935"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13505",
+              "name": "Bouleau classique",
+              "name_en": "Classic Birch",
+              "hex": [
+                "#918669"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "13801",
+              "name": "Marron argile",
+              "name_en": "Clay Brown",
+              "hex": [
+                "#995F11"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PLA-CF",
+          "family": "PLA-CF",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 210,
+            "max": 250
+          },
+          "drying": {
+            "temp": "50–60",
+            "hours": "8"
+          },
+          "bambu_id": "GFA50",
+          "colors": [
+            {
+              "code": "14100",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "14101",
+              "name": "Gris lave",
+              "name_en": "Lava Gray",
+              "hex": [
+                "#4D5054"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "14200",
+              "name": "Rouge bordeaux",
+              "name_en": "Burgundy Red",
+              "hex": [
+                "#951E23"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "14500",
+              "name": "Vert matcha",
+              "name_en": "Matcha Green",
+              "hex": [
+                "#5C9748"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "14600",
+              "name": "Jean bleu",
+              "name_en": "Jeans Blue",
+              "hex": [
+                "#6E88BC"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "14601",
+              "name": "Bleu royal",
+              "name_en": "Royal Blue",
+              "hex": [
+                "#2842AD"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "14700",
+              "name": "Violet iris",
+              "name_en": "Iris Purple",
+              "hex": [
+                "#69398E"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PPA-CF",
+          "family": "PPA-CF",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 280,
+            "max": 320
+          },
+          "drying": {
+            "temp": "100–130",
+            "hours": "8–12"
+          },
+          "bambu_id": "GFN06",
+          "colors": [
+            {
+              "code": "73100",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PPS-CF",
+          "family": "PPS-CF",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 310,
+            "max": 340
+          },
+          "drying": {
+            "temp": "110–140",
+            "hours": "8–12"
+          },
+          "bambu_id": "GFT02",
+          "colors": [
+            {
+              "code": "76100",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "PVA",
+          "family": "PVA",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 210,
+            "max": 250
+          },
+          "drying": {
+            "temp": "80",
+            "hours": "8–12"
+          },
+          "bambu_id": "GFS04",
+          "colors": [
+            {
+              "code": "66400",
+              "name": "Transparent",
+              "name_en": "Clear",
+              "hex": [
+                "#F0F1A8"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "Support for ABS",
+          "family": "SUPPORT",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 240,
+            "max": 270
+          },
+          "drying": {
+            "temp": "80",
+            "hours": "4"
+          },
+          "bambu_id": "GFS06",
+          "colors": [
+            {
+              "code": "66100",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "Support for PA/PET",
+          "family": "SUPPORT",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "drying": {
+            "temp": "75–85",
+            "hours": "8–12"
+          },
+          "bambu_id": "GFS03",
+          "notes": "températures buse non publiées par Bambu Lab",
+          "colors": [
+            {
+              "code": "65500",
+              "name": "Vert",
+              "name_en": "Green",
+              "hex": [
+                "#C0DF16"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "Support for PLA",
+          "family": "SUPPORT",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50–60",
+            "hours": "8"
+          },
+          "bambu_id": "GFS02",
+          "colors": [
+            {
+              "code": "65104",
+              "name": "White",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "Support for PLA/PETG",
+          "family": "SUPPORT",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 190,
+            "max": 240
+          },
+          "drying": {
+            "temp": "50–60",
+            "hours": "8"
+          },
+          "bambu_id": "GFS05",
+          "colors": [
+            {
+              "code": "65102",
+              "name": "Nature",
+              "name_en": "Nature",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "65103",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "TPU 75A",
+          "family": "TPU",
+          "diameter": 2.85,
+          "tolerance": 0.03,
+          "drying": {
+            "temp": "65–75",
+            "hours": "8"
+          },
+          "bambu_id": "GFU06",
+          "notes": "températures buse non publiées par Bambu Lab",
+          "colors": [
+            {
+              "code": "56100",
+              "name": "Black",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "56200",
+              "name": "Red",
+              "name_en": "Red",
+              "hex": [
+                "#E4002B"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "56300",
+              "name": "Mandarin Orange",
+              "name_en": "Mandarin Orange",
+              "hex": [
+                "#FFA06A"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "56400",
+              "name": "Lemon Yellow",
+              "name_en": "Lemon Yellow",
+              "hex": [
+                "#FBDB65"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "56401",
+              "name": "Dark Ivory",
+              "name_en": "Dark Ivory",
+              "hex": [
+                "#F1E6B2"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "56500",
+              "name": "Dark Green",
+              "name_en": "Dark Green",
+              "hex": [
+                "#617354"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "56501",
+              "name": "Grass Green",
+              "name_en": "Grass Green",
+              "hex": [
+                "#7CCC6C"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "56600",
+              "name": "Cyan",
+              "name_en": "Cyan",
+              "hex": [
+                "#00A3E1"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "56700",
+              "name": "Purple",
+              "name_en": "Purple",
+              "hex": [
+                "#AD96DC"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "56701",
+              "name": "Pink",
+              "name_en": "Pink",
+              "hex": [
+                "#FABBCB"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "TPU 85A",
+          "family": "TPU",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 200,
+            "max": 240
+          },
+          "drying": {
+            "temp": "65–75",
+            "hours": "8"
+          },
+          "bambu_id": "GFU04",
+          "colors": [
+            {
+              "code": "51107",
+              "name": "Black",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51201",
+              "name": "Rose Beige/Flesh",
+              "name_en": "Rose Beige/Flesh",
+              "hex": [
+                "#F3CFB2"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51305",
+              "name": "Neon Orange",
+              "name_en": "Neon Orange",
+              "hex": [
+                "#F68B1B"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51500",
+              "name": "Light Cyan",
+              "name_en": "Light Cyan",
+              "hex": [
+                "#C3E2D6"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51501",
+              "name": "Lime Green",
+              "name_en": "Lime Green",
+              "hex": [
+                "#CDEA80"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "TPU 90A",
+          "family": "TPU",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 200,
+            "max": 240
+          },
+          "drying": {
+            "temp": "65–75",
+            "hours": "8"
+          },
+          "bambu_id": "GFU03",
+          "colors": [
+            {
+              "code": "51103",
+              "name": "Black",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51105",
+              "name": "White",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51106",
+              "name": "Quicksilver",
+              "name_en": "Quicksilver",
+              "hex": [
+                "#9EA2A2"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51601",
+              "name": "Crystal Blue",
+              "name_en": "Crystal Blue",
+              "hex": [
+                "#7EB4E1"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51700",
+              "name": "Grape Jelly",
+              "name_en": "Grape Jelly",
+              "hex": [
+                "#D6ABFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51800",
+              "name": "Cocoa Brown",
+              "name_en": "Cocoa Brown",
+              "hex": [
+                "#5C4738"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51900",
+              "name": "Frozen",
+              "name_en": "Frozen",
+              "hex": [
+                "#40B6E4",
+                "#FFFFFF"
+              ],
+              "finish": "dégradé"
+            },
+            {
+              "code": "51901",
+              "name": "Blaze",
+              "name_en": "Blaze",
+              "hex": [
+                "#D21B3C",
+                "#F1AAA8"
+              ],
+              "finish": "dégradé"
+            }
+          ]
+        },
+        {
+          "name": "TPU 95A",
+          "family": "TPU",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 200,
+            "max": 250
+          },
+          "drying": {
+            "temp": "65–75",
+            "hours": "8"
+          },
+          "bambu_id": "GFU01",
+          "colors": [
+            {
+              "code": "50100",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "50101",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "TPU 95A HF",
+          "family": "TPU",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 200,
+            "max": 250
+          },
+          "drying": {
+            "temp": "65–75",
+            "hours": "8"
+          },
+          "bambu_id": "GFU00",
+          "colors": [
+            {
+              "code": "51100",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#101820"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51101",
+              "name": "Gris",
+              "name_en": "Gray",
+              "hex": [
+                "#898D8D"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51102",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51200",
+              "name": "Rouge",
+              "name_en": "Red",
+              "hex": [
+                "#C8102E"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51400",
+              "name": "Jaune",
+              "name_en": "Yellow",
+              "hex": [
+                "#F3E600"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "51600",
+              "name": "Bleu",
+              "name_en": "Blue",
+              "hex": [
+                "#0072CE"
+              ],
+              "finish": "uni"
+            }
+          ]
+        },
+        {
+          "name": "TPU for AMS",
+          "family": "TPU",
+          "diameter": 1.75,
+          "tolerance": 0.03,
+          "nozzle_temp": {
+            "min": 220,
+            "max": 240
+          },
+          "drying": {
+            "temp": "65–75",
+            "hours": "8"
+          },
+          "bambu_id": "GFU02",
+          "colors": [
+            {
+              "code": "53100",
+              "name": "Blanc",
+              "name_en": "White",
+              "hex": [
+                "#FFFFFF"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "53101",
+              "name": "Noir",
+              "name_en": "Black",
+              "hex": [
+                "#000000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "53102",
+              "name": "Gris",
+              "name_en": "Gray",
+              "hex": [
+                "#939393"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "53200",
+              "name": "Rouge",
+              "name_en": "Red",
+              "hex": [
+                "#ED0000"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "53400",
+              "name": "Jaune",
+              "name_en": "Yellow",
+              "hex": [
+                "#F9EF41"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "53500",
+              "name": "Vert fluo",
+              "name_en": "Neon Green",
+              "hex": [
+                "#90FF1A"
+              ],
+              "finish": "uni"
+            },
+            {
+              "code": "53600",
+              "name": "Bleu",
+              "name_en": "Blue",
+              "hex": [
+                "#5898DD"
+              ],
+              "finish": "uni"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-02"
+}
