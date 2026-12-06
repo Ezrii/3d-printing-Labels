@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Installeur MSI de Filament Labels (WiX v4).
+  Compilé dans la CI avec : wix build wix/filament-labels.wxs -d Version=x.y.z
+  Les fichiers sources sont ceux du dossier dist\filament-labels produit par l'étape "Package".
+-->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="Filament Labels"
+           Manufacturer="Ezrii"
+           Version="$(Version)"
+           UpgradeCode="5C094545-90B5-40A2-AA22-763458091A67"
+           Scope="perMachine"
+           InstallerVersion="500"
+           Compressed="yes">
+
+    <MajorUpgrade DowngradeErrorMessage="Une version plus récente de Filament Labels est déjà installée." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <Feature Id="Main" Title="Filament Labels" Level="1">
+      <ComponentRef Id="AppExe" />
+      <ComponentRef Id="AppDocs" />
+      <ComponentRef Id="AppCatalog" />
+      <ComponentRef Id="StartMenuShortcut" />
+    </Feature>
+
+    <StandardDirectory Id="ProgramFiles6432Folder">
+      <Directory Id="INSTALLFOLDER" Name="Filament Labels">
+        <Component Id="AppExe" Guid="6D423D6A-A378-400D-9B1C-B812C68F7F45">
+          <File Id="FilamentLabelsExe" Source="dist\filament-labels\filament-labels.exe" KeyPath="yes" />
+        </Component>
+        <Component Id="AppDocs" Guid="20A999A8-46C4-4841-92FE-B12EBB1B45F7">
+          <File Id="ReadmeFile" Source="dist\filament-labels\README.md" KeyPath="yes" />
+          <File Id="LicenseFile" Source="dist\filament-labels\LICENSE" />
+          <File Id="OflFile" Source="dist\filament-labels\OFL-Antonio.txt" />
+        </Component>
+        <Directory Id="CATALOGDIR" Name="catalog">
+          <Component Id="AppCatalog" Guid="72C50778-EEBE-4775-BBC0-5FFBE79984D5">
+            <File Id="CatalogFile" Source="dist\filament-labels\catalog\filaments.json" KeyPath="yes" />
+          </Component>
+        </Directory>
+      </Directory>
+    </StandardDirectory>
+
+    <StandardDirectory Id="ProgramMenuFolder">
+      <Component Id="StartMenuShortcut" Guid="4D29DA66-9EE7-447A-AC78-001DE4A9A5BE">
+        <Shortcut Id="FilamentLabelsShortcut"
+                  Name="Filament Labels"
+                  Description="Générateur d'étiquettes de filament"
+                  Target="[INSTALLFOLDER]filament-labels.exe"
+                  WorkingDirectory="INSTALLFOLDER" />
+        <RemoveFolder Id="RemoveAppMenuFolder" On="uninstall" />
+        <RegistryValue Root="HKCU" Key="Software\Ezrii\FilamentLabels" Name="installed" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+    </StandardDirectory>
+  </Package>
+</Wix>
