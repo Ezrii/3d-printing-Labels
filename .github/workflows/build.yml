@@ -11,7 +11,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: dtolnay/rust-toolchain@stable
       - run: sudo apt-get update && sudo apt-get install -y libgtk-3-dev libxkbcommon-dev
       - run: cargo test --workspace
@@ -19,7 +19,7 @@ jobs:
   windows:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: dtolnay/rust-toolchain@stable
       - run: cargo build --release -p label-app
       - name: Package
@@ -30,7 +30,7 @@ jobs:
           Copy-Item catalog/filaments.json dist/filament-labels/catalog/
           Copy-Item README.md, LICENSE dist/filament-labels/
           Copy-Item crates/label-core/assets/fonts/OFL.txt dist/filament-labels/OFL-Antonio.txt
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: filament-labels-windows-x86_64
           path: dist/filament-labels
