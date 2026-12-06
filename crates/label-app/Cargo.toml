@@ -1,0 +1,20 @@
+[package]
+name = "label-app"
+description = "Générateur d'étiquettes de bobines de filament (interface graphique)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "filament-labels"
+path = "src/main.rs"
+
+[dependencies]
+label-core = { path = "../label-core" }
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts", "persistence", "accesskit", "clipboard", "links", "wayland", "x11"] }
+egui = { version = "0.38", features = ["monochrome_emoji_fonts"] }
+rfd = "0.18"
+open = "5"
