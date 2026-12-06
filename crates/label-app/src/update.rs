@@ -51,7 +51,7 @@ impl std::fmt::Display for Version {
 }
 
 /// Résultat d'une vérification.
-#[derive(Debug, PartialEq, Eq)]
+#[derive(Clone, Debug, PartialEq, Eq)]
 pub enum UpdateResult {
     UpToDate,
     Available(Version),
