@@ -5,6 +5,7 @@ use crate::ui::catalog_editor::{CatalogEditor, Dialog, EditorEvent};
 use crate::ui::picker::{PickerEvent, PickerState};
 use crate::ui::preview::PreviewState;
 use crate::ui::{editor, list, theme};
+use crate::update::{self, UpdateResult, Version};
 use egui::{RichText, Ui};
 use label_core::catalog::{ColorEntry, Material};
 use label_core::{Catalog, LabelData, Project};
@@ -33,6 +34,15 @@ pub struct FilamentLabelsApp {
     dialog: Option<Dialog>,
     status: Option<(String, bool, f64)>,
     show_help: bool,
+    /// Vérification de version en cours (résultat attendu par le canal).
+    update_rx: Option<std::sync::mpsc::Receiver<UpdateResult>>,
+    /// L'utilisateur a demandé la vérification : on affiche aussi les cas « à jour » et « erreur ».
+    update_manual: bool,
+    /// Version plus récente publiée sur GitHub, si elle existe.
+    update_available: Option<Version>,
+    /// Dernier résultat de vérification, affiché dans « À propos ».
+    update_last: Option<UpdateResult>,
+    show_about: bool,
 }
 
 impl FilamentLabelsApp {
@@ -61,6 +71,8 @@ impl FilamentLabelsApp {
         let arg_project = std::env::args_os().nth(1).map(PathBuf::from);
         let project = arg_project.as_deref().and_then(|p| Project::load(p).ok());
         let project_path = project.as_ref().and(arg_project);
+        // Vérification silencieuse au démarrage.
+        let update_rx = Some(update::spawn_check(cc.egui_ctx.clone()));
         Self {
             catalog,
             catalog_path,
@@ -76,6 +88,49 @@ impl FilamentLabelsApp {
             dialog: None,
             status,
             show_help: false,
+            update_rx,
+            update_manual: false,
+            update_available: None,
+            update_last: None,
+            show_about: false,
+        }
+    }
+
+    /// Lance une vérification de version (sans doublon).
+    fn start_update_check(&mut self, ctx: &egui::Context, manual: bool) {
+        if self.update_rx.is_some() {
+            return;
+        }
+        self.update_rx = Some(update::spawn_check(ctx.clone()));
+        self.update_manual = manual;
+        if manual {
+            self.info(ctx, "Recherche de mises à jour…");
+        }
+    }
+
+    fn on_update_result(&mut self, ctx: &egui::Context, res: UpdateResult) {
+        let current = Version::current();
+        self.update_last = Some(res.clone());
+        match res {
+            UpdateResult::UpToDate => {
+                if self.update_manual {
+                    self.info(ctx, format!("Version à jour ({current})"));
+                }
+            }
+            UpdateResult::Available(v) => {
+                self.update_available = Some(v);
+                if self.update_manual {
+                    self.info(
+                        ctx,
+                        format!("Nouvelle version disponible : {v} (vous avez {current})"),
+                    );
+                }
+            }
+            UpdateResult::Failed(e) => {
+                if self.update_manual {
+                    self.error(ctx, format!("Vérification impossible : {e}"));
+                }
+            }
         }
     }
 
@@ -256,6 +311,12 @@ impl FilamentLabelsApp {
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                 if ui.button("?").on_hover_text("Aide").clicked() {
                     self.show_help = true;
+                }
+                if let Some(v) = self.update_available {
+                    ui.hyperlink_to(
+                        RichText::new(format!("Version {v} disponible")).color(theme::AMBER),
+                        update::RELEASES_URL,
+                    );
                 }
                 let pages = self.project.layout().len();
                 ui.label(
@@ -438,7 +499,81 @@ impl FilamentLabelsApp {
                     }));
                 }
             }
+            ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                ui.label(
+                    RichText::new(format!("v{}", Version::current()))
+                        .small()
+                        .color(theme::MUTED),
+                );
+                if ui.small_button("À propos").clicked() {
+                    self.show_about = true;
+                }
+            });
         });
+    }
+
+    fn about_window(&mut self, ctx: &egui::Context) {
+        let mut open = self.show_about;
+        let checking = self.update_rx.is_some();
+        egui::Window::new("À propos")
+            .open(&mut open)
+            .collapsible(false)
+            .resizable(false)
+            .default_width(440.0)
+            .show(ctx, |ui| {
+                ui.heading("Filament Labels");
+                ui.label(format!("Version {}", Version::current()));
+                ui.label(
+                    "Générateur d'étiquettes de filament pour bobines Bambu Lab et autres marques.",
+                );
+                ui.add_space(6.0);
+                ui.label(
+                    RichText::new("Licence du code : Apache License 2.0 (fichier LICENSE).")
+                        .small(),
+                );
+                ui.label(RichText::new("Police Antonio : SIL Open Font License 1.1.").small());
+                ui.label(
+                    RichText::new("Données Bambu Lab : Bambu Studio (AGPL-3.0) et wiki Bambu Lab.")
+                        .small(),
+                );
+                ui.separator();
+                ui.horizontal(|ui| {
+                    if ui
+                        .add_enabled(!checking, egui::Button::new("Vérifier les mises à jour"))
+                        .clicked()
+                    {
+                        self.start_update_check(ctx, true);
+                    }
+                    if checking {
+                        ui.spinner();
+                        ui.label(
+                            RichText::new("Recherche en cours…")
+                                .small()
+                                .color(theme::MUTED),
+                        );
+                    }
+                });
+                match &self.update_last {
+                    Some(UpdateResult::UpToDate) => {
+                        ui.label("Vous avez la dernière version.");
+                    }
+                    Some(UpdateResult::Available(v)) => {
+                        ui.hyperlink_to(
+                            RichText::new(format!("Version {v} disponible : la télécharger"))
+                                .color(theme::AMBER),
+                            update::RELEASES_URL,
+                        );
+                    }
+                    Some(UpdateResult::Failed(e)) => {
+                        ui.label(
+                            RichText::new(format!("Vérification impossible : {e}"))
+                                .color(theme::RED),
+                        );
+                    }
+                    None => {}
+                }
+            });
+        self.show_about = open;
     }
 
     fn help_window(&mut self, ctx: &egui::Context) {
@@ -480,6 +615,11 @@ impl eframe::App for FilamentLabelsApp {
     fn ui(&mut self, ui: &mut Ui, _frame: &mut eframe::Frame) {
         let ctx = ui.ctx().clone();
         self.shortcuts(&ctx);
+        let received = self.update_rx.as_ref().and_then(|rx| rx.try_recv().ok());
+        if let Some(res) = received {
+            self.update_rx = None;
+            self.on_update_result(&ctx, res);
+        }
 
         egui::Panel::top("toolbar")
             .frame(
@@ -543,6 +683,9 @@ impl eframe::App for FilamentLabelsApp {
         }
         if self.show_help {
             self.help_window(&ctx);
+        }
+        if self.show_about {
+            self.about_window(&ctx);
         }
     }
 

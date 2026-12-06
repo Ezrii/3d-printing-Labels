@@ -41,7 +41,29 @@ jobs:
           Copy-Item catalog/filaments.json dist/filament-labels/catalog/
           Copy-Item README.md, LICENSE dist/filament-labels/
           Copy-Item crates/label-core/assets/fonts/OFL.txt dist/filament-labels/OFL-Antonio.txt
+      - name: Cohérence des versions (tag, Cargo.toml, version.json)
+        if: github.ref_type == 'tag'
+        shell: pwsh
+        run: |
+          $tag = $env:GITHUB_REF_NAME.TrimStart('v')
+          $cargo = (Select-String -Path Cargo.toml -Pattern '^version = "([^"]+)"' | Select-Object -First 1).Matches[0].Groups[1].Value
+          $json = (Get-Content version.json -Raw | ConvertFrom-Json).version
+          if ($cargo -ne $tag -or $json -ne $tag) {
+            throw "Versions incohérentes : tag=$tag, Cargo.toml=$cargo, version.json=$json"
+          }
+      - name: Installeur MSI (WiX v4)
+        shell: pwsh
+        run: |
+          dotnet tool install --global wix --version 4.0.5
+          $v = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME.TrimStart('v') } else { '0.1.0' }
+          New-Item -ItemType Directory dist/msi -Force | Out-Null
+          wix build wix/filament-labels.wxs -d Version=$v -o "dist/msi/FilamentLabels-$v-x64.msi"
+          if ($LASTEXITCODE -ne 0) { throw "wix build a échoué ($LASTEXITCODE)" }
       - uses: actions/upload-artifact@v5
         with:
           name: filament-labels-windows-x86_64
           path: dist/filament-labels
+      - uses: actions/upload-artifact@v5
+        with:
+          name: filament-labels-msi
+          path: dist/msi/*.msi
