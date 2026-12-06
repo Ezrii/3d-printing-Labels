@@ -4,8 +4,10 @@ use serde::Deserialize;
 use std::sync::mpsc;
 use std::time::Duration;
 
-/// Dépôt dont on lit les tags (`vX.Y.Z`).
-pub const REPO: &str = "Ezrii/3d-printing-Labels";
+/// Fichier publié sur `main` avec le numéro de la dernière version (`version.json`).
+/// Lu sur raw.githubusercontent.com : pas de limite de débit comme l'API.
+pub const VERSION_URL: &str =
+    "https://raw.githubusercontent.com/Ezrii/3d-printing-Labels/main/version.json";
 /// Page où télécharger la version à jour.
 pub const RELEASES_URL: &str = "https://github.com/Ezrii/3d-printing-Labels/releases";
 
@@ -56,47 +58,41 @@ pub enum UpdateResult {
     Failed(String),
 }
 
-/// Version la plus élevée parmi les noms de tags (les tags qui ne sont pas des versions sont ignorés).
-pub fn newest_tag(names: &[String]) -> Option<Version> {
-    names.iter().filter_map(|n| Version::parse(n)).max()
-}
-
-/// Compare les tags de GitHub à la version courante.
-pub fn compare(names: &[String], current: Version) -> UpdateResult {
-    match newest_tag(names) {
-        Some(v) if v > current => UpdateResult::Available(v),
-        Some(_) => UpdateResult::UpToDate,
-        None => UpdateResult::Failed("aucun tag de version trouvé sur GitHub".into()),
+/// Compare la version publiée à la version courante.
+pub fn compare(latest: Version, current: Version) -> UpdateResult {
+    if latest > current {
+        UpdateResult::Available(latest)
+    } else {
+        UpdateResult::UpToDate
     }
 }
 
 #[derive(Deserialize)]
-struct TagRef {
-    name: String,
+struct VersionFile {
+    version: String,
 }
 
-/// Noms des tags du dépôt, lus sur l'API GitHub (une seule page de 100 tags).
-pub fn fetch_tag_names() -> anyhow::Result<Vec<String>> {
-    use anyhow::Context;
-    let url = format!("https://api.github.com/repos/{REPO}/tags?per_page=100");
-    let tags: Vec<TagRef> = ureq::get(&url)
+/// Dernière version publiée, lue dans `version.json` sur la branche principale.
+pub fn fetch_latest() -> anyhow::Result<Version> {
+    use anyhow::{anyhow, Context};
+    let file: VersionFile = ureq::get(VERSION_URL)
         .set(
             "User-Agent",
             concat!("filament-labels/", env!("CARGO_PKG_VERSION")),
         )
-        .set("Accept", "application/vnd.github+json")
         .timeout(Duration::from_secs(10))
         .call()
-        .context("connexion à GitHub impossible")?
+        .context("connexion impossible")?
         .into_json()
-        .context("réponse de GitHub illisible")?;
-    Ok(tags.into_iter().map(|t| t.name).collect())
+        .context("version.json illisible")?;
+    Version::parse(&file.version)
+        .ok_or_else(|| anyhow!("numéro de version invalide : {}", file.version))
 }
 
 /// Vérifie la version en bloquant ; à appeler hors du thread de l'interface.
 pub fn check() -> UpdateResult {
-    match fetch_tag_names() {
-        Ok(names) => compare(&names, Version::current()),
+    match fetch_latest() {
+        Ok(latest) => compare(latest, Version::current()),
         Err(e) => UpdateResult::Failed(format!("{e:#}")),
     }
 }
@@ -115,39 +111,24 @@ pub fn spawn_check(ctx: egui::Context) -> mpsc::Receiver<UpdateResult> {
 mod tests {
     use super::*;
 
-    fn names(v: &[&str]) -> Vec<String> {
-        v.iter().map(|s| s.to_string()).collect()
-    }
-
     #[test]
-    fn parse_accepts_tags_and_rejects_prereleases() {
+    fn parse_accepts_plain_and_v_prefixed_versions() {
         assert_eq!(Version::parse("v1.2.3"), Version::parse("1.2.3"));
         assert_eq!(Version::parse("1.2").map(|v| v.patch), Some(0));
-        assert_eq!(Version::parse("v1.0.0-rc1"), None);
-        assert_eq!(Version::parse("release-2"), None);
+        assert_eq!(Version::parse("1.0.0-rc1"), None);
         assert_eq!(Version::parse("1.2.3.4"), None);
-    }
-
-    #[test]
-    fn newest_ignores_non_versions_and_orders_numerically() {
-        let t = names(&["v1.10.0", "v1.9.0", "latest", "v0.1.0-beta", "v1.2.0"]);
-        assert_eq!(newest_tag(&t).map(|v| v.to_string()), Some("1.10.0".into()));
+        assert_eq!(Version::parse("n'importe quoi"), None);
     }
 
     #[test]
     fn compare_reports_update_and_up_to_date() {
         let cur = Version::parse("1.0.0").unwrap();
+        let new = Version::parse("1.10.0").unwrap();
+        assert_eq!(compare(new, cur), UpdateResult::Available(new));
+        assert_eq!(compare(cur, cur), UpdateResult::UpToDate);
         assert_eq!(
-            compare(&names(&["v1.0.0", "v1.1.0"]), cur),
-            UpdateResult::Available(Version::parse("1.1.0").unwrap())
-        );
-        assert_eq!(
-            compare(&names(&["v1.0.0", "v0.9.0"]), cur),
+            compare(Version::parse("0.9.0").unwrap(), cur),
             UpdateResult::UpToDate
         );
-        assert!(matches!(
-            compare(&names(&["main"]), cur),
-            UpdateResult::Failed(_)
-        ));
     }
 }
