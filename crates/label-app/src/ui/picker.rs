@@ -6,6 +6,7 @@ use label_core::catalog::Catalog;
 use label_core::LabelData;
 
 /// Demandes du sélecteur vers l'application.
+#[allow(clippy::large_enum_variant)]
 pub enum PickerEvent {
     Add(LabelData, u32),
     AddBlank,

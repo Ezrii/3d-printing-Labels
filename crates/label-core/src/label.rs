@@ -60,10 +60,7 @@ impl LabelData {
             title: m.name.clone(),
             code: c.code.clone(),
             color_name: c.name.clone(),
-            color_name_en: c
-                .name_en
-                .clone()
-                .filter(|e| !e.trim().is_empty()),
+            color_name_en: c.name_en.clone().filter(|e| !e.trim().is_empty()),
             hex: if c.hex.is_empty() {
                 vec!["#888888".into()]
             } else {
@@ -185,9 +182,11 @@ mod tests {
 
     #[test]
     fn color_lines_fr_then_en() {
-        let mut d = LabelData::default();
-        d.color_name = "Blanc".into();
-        d.color_name_en = Some("White".into());
+        let mut d = LabelData {
+            color_name: "Blanc".into(),
+            color_name_en: Some("White".into()),
+            ..LabelData::default()
+        };
         assert_eq!(d.color_lines(), vec!["BLANC", "WHITE"]);
         d.color_name_en = Some("blanc".into());
         assert_eq!(d.color_lines(), vec!["BLANC"]);
