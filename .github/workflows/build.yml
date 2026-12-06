@@ -10,7 +10,13 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - name: Checkout manuel (dépôt SHA-256, non géré par actions/checkout)
+        shell: bash
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin "${{ github.server_url }}/${{ github.repository }}.git"
+          git fetch --depth=1 origin "${{ github.ref }}"
+          git checkout --force FETCH_HEAD
       - uses: dtolnay/rust-toolchain@stable
       - run: sudo apt-get update && sudo apt-get install -y libgtk-3-dev libxkbcommon-dev
       - run: cargo test --workspace
@@ -18,7 +24,13 @@ jobs:
   windows:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v5
+      - name: Checkout manuel (dépôt SHA-256, non géré par actions/checkout)
+        shell: bash
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin "${{ github.server_url }}/${{ github.repository }}.git"
+          git fetch --depth=1 origin "${{ github.ref }}"
+          git checkout --force FETCH_HEAD
       - uses: dtolnay/rust-toolchain@stable
       - run: cargo build --release -p label-app
       - name: Package
