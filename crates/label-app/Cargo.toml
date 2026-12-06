@@ -17,4 +17,5 @@ anyhow.workspace = true
 eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts", "persistence", "accesskit", "clipboard", "links", "wayland", "x11"] }
 egui = { version = "0.38", features = ["monochrome_emoji_fonts"] }
 rfd = "0.18"
+ureq = { version = "2", features = ["json"] }
 open = "5"

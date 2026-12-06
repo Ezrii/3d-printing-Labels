@@ -5,6 +5,7 @@ mod actions;
 mod app;
 mod paths;
 mod ui;
+mod update;
 
 fn main() -> eframe::Result<()> {
     let options = eframe::NativeOptions {
