@@ -119,16 +119,19 @@ impl LabelData {
         }
     }
 
-    /// Ligne du nom de couleur : « BLANC · WHITE » (français puis anglais si différent).
-    pub fn color_line(&self) -> String {
+    /// Lignes du nom de couleur, dans l'ordre d'impression : français puis anglais
+    /// (en majuscules), anglais omis s'il est vide ou identique au français.
+    pub fn color_lines(&self) -> Vec<String> {
         let fr = self.color_name.trim();
         let en = self.color_name_en.as_deref().map(str::trim).unwrap_or("");
-        match (fr.is_empty(), en.is_empty() || en.eq_ignore_ascii_case(fr)) {
-            (true, true) => String::new(),
-            (true, false) => en.to_uppercase(),
-            (false, true) => fr.to_uppercase(),
-            (false, false) => format!("{} · {}", fr.to_uppercase(), en.to_uppercase()),
+        let mut v = Vec::new();
+        if !fr.is_empty() {
+            v.push(fr.to_uppercase());
         }
+        if !en.is_empty() && !en.eq_ignore_ascii_case(fr) {
+            v.push(en.to_uppercase());
+        }
+        v
     }
 
     /// Petite ligne sous le nom de couleur : « BAMBU LAB · PLA ».
@@ -181,17 +184,17 @@ mod tests {
     }
 
     #[test]
-    fn color_line_fr_then_en() {
+    fn color_lines_fr_then_en() {
         let mut d = LabelData::default();
         d.color_name = "Blanc".into();
         d.color_name_en = Some("White".into());
-        assert_eq!(d.color_line(), "BLANC · WHITE");
+        assert_eq!(d.color_lines(), vec!["BLANC", "WHITE"]);
         d.color_name_en = Some("blanc".into());
-        assert_eq!(d.color_line(), "BLANC");
+        assert_eq!(d.color_lines(), vec!["BLANC"]);
         d.color_name_en = None;
-        assert_eq!(d.color_line(), "BLANC");
+        assert_eq!(d.color_lines(), vec!["BLANC"]);
         d.color_name = String::new();
         d.color_name_en = Some("White".into());
-        assert_eq!(d.color_line(), "WHITE");
+        assert_eq!(d.color_lines(), vec!["WHITE"]);
     }
 }

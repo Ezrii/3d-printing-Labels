@@ -95,22 +95,20 @@ pub fn label_svg(d: &LabelData, ox: f32, oy: f32, opt: &RenderOptions) -> String
     let mut p = |d: String, fill: &str| {
         let _ = write!(g, r#"<path d="{d}" fill="{fill}"/>"#);
     };
-    // bloc gauche : code, nom de couleur, marque · famille
+    // bloc gauche : code, noms de couleur (FR au-dessus, EN dessous), marque · famille
     p(
-        bold.path(&d.code, 15.5, 17.0, 10.0, Some(23.0), Anchor::Middle),
+        bold.path(&d.code, 15.5, 15.6, 9.0, Some(23.0), Anchor::Middle),
         &a,
     );
-    let color_line = d.color_line();
-    if !color_line.is_empty() {
+    let lines = d.color_lines();
+    let slots: &[f32] = match lines.len() {
+        2 => &[19.5, 22.9],
+        1 => &[21.2],
+        _ => &[],
+    };
+    for (line, y) in lines.iter().zip(slots) {
         p(
-            reg.path(
-                &color_line,
-                15.5,
-                22.6,
-                2.4,
-                Some(23.0),
-                Anchor::Middle,
-            ),
+            reg.path(line, 15.5, *y, 2.1, Some(23.0), Anchor::Middle),
             INK,
         );
     }
