@@ -22,8 +22,18 @@ pub fn show(ui: &mut Ui, item: &mut LabelItem) -> bool {
             };
             text(ui, "Code", &mut d.code);
             text(ui, "Titre (gamme)", &mut d.title);
-            text(ui, "Nom de couleur", &mut d.color_name);
+            text(ui, "Nom de couleur (FR)", &mut d.color_name);
             text(ui, "Marque", &mut d.brand);
+            let mut en = d.color_name_en.clone().unwrap_or_default();
+            ui.label(RichText::new("Nom de couleur (EN)").color(MUTED));
+            if ui
+                .add(egui::TextEdit::singleline(&mut en).desired_width(w))
+                .changed()
+            {
+                d.color_name_en = (!en.trim().is_empty()).then_some(en);
+                changed = true;
+            }
+            ui.end_row();
 
             ui.label(RichText::new("Matériau").color(MUTED));
             ui.horizontal(|ui| {

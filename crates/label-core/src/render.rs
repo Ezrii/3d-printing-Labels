@@ -100,10 +100,11 @@ pub fn label_svg(d: &LabelData, ox: f32, oy: f32, opt: &RenderOptions) -> String
         bold.path(&d.code, 15.5, 17.0, 10.0, Some(23.0), Anchor::Middle),
         &a,
     );
-    if !d.color_name.trim().is_empty() {
+    let color_line = d.color_line();
+    if !color_line.is_empty() {
         p(
             reg.path(
-                &d.color_name.to_uppercase(),
+                &color_line,
                 15.5,
                 22.6,
                 2.4,

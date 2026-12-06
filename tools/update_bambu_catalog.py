@@ -17,6 +17,35 @@ SRC_URL = ("https://raw.githubusercontent.com/bambulab/BambuStudio/master/"
            "resources/profiles/BBL/filament/filaments_color_codes.json")
 BRAND = "Bambu Lab"
 
+# Traduction française des noms de couleur qui n'en ont pas dans la source officielle
+# (la source ne fournit que l'anglais pour ces couleurs). Clé = nom anglais exact.
+# Les noms propres ou ambigus non traduits restent en anglais et sont signalés à l'exécution.
+FR_NAMES = {
+    "Absolute Black": "Noir absolu", "Apricot": "Abricot", "Aurora Purple": "Violet aurore",
+    "Avocado Green": "Vert avocat", "Baby Blue": "Bleu bébé", "Beige": "Beige", "Black": "Noir",
+    "Blaze": "Brasier", "Blue": "Bleu", "Bright Green": "Vert vif", "Bronze": "Bronze",
+    "Caramel": "Caramel", "Champagne": "Champagne", "Cherry Pink": "Rose cerise",
+    "Cobalt Blue Metallic": "Bleu cobalt métallisé", "Cocoa Brown": "Brun cacao",
+    "Copper Brown Metallic": "Brun cuivre métallisé", "Crystal Blue": "Bleu cristal", "Cyan": "Cyan",
+    "Dark Beige": "Beige foncé", "Dark Blue": "Bleu foncé", "Dark Brown": "Brun foncé",
+    "Dark Gray": "Gris foncé", "Dark Green": "Vert foncé", "Dark Ivory": "Ivoire foncé",
+    "Dawn Radiance": "Aube radieuse", "Frozen": "Givré", "Grape Jelly": "Gelée de raisin",
+    "Grass Green": "Vert herbe", "Gray": "Gris", "Green": "Vert", "Hot Pink": "Rose vif",
+    "Ice Blue": "Bleu glacé", "Iridium Gold Metallic": "Or iridium métallisé",
+    "Iron Gray Metallic": "Gris fer métallisé", "Lavender": "Lavande", "Lemon Yellow": "Jaune citron",
+    "Light Cyan": "Cyan clair", "Light Jade": "Jade clair", "Lime": "Citron vert",
+    "Lime Green": "Vert citron", "Magenta": "Magenta", "Mandarin Orange": "Orange mandarine",
+    "Matte Beige": "Beige mat", "Mellow Yellow": "Jaune doux", "Milky Pink": "Rose laiteux",
+    "Misty Blue": "Bleu brumeux", "Mystic Magenta": "Magenta mystique", "Nature": "Naturel",
+    "Navy Blue": "Bleu marine", "Neon Orange": "Orange fluo", "Olive": "Olive", "Orange": "Orange",
+    "Oxide Green Metallic": "Vert oxyde métallisé", "Phantom Blue": "Bleu fantôme",
+    "Pine Green": "Vert pin", "Pink": "Rose", "Pure White": "Blanc pur", "Purple": "Violet",
+    "Quicksilver": "Vif-argent", "Red": "Rouge", "Reflex Blue": "Bleu réflex",
+    "Rose Beige": "Beige rosé", "Rose Beige/Flesh": "Beige rosé / chair", "Silver": "Argenté",
+    "Sunflower Yellow": "Jaune tournesol", "Teal": "Sarcelle", "Transparent": "Transparent",
+    "Turquoise": "Turquoise", "Violet": "Violet", "White": "Blanc", "Yellow": "Jaune",
+}
+
 # ligne produit -> (famille pour l'accent, buse min, buse max)  [profils BambuStudio]
 LINES = {
     "PLA Basic": ("PLA", 190, 240), "PLA Matte": ("PLA", 190, 240), "PLA Lite": ("PLA", 190, 240),
@@ -92,10 +121,14 @@ def build_brand(rows):
             }
             materials[line] = m
         names = r.get("fila_color_name", {})
+        en = names.get("en") or None
+        fr = names.get("fr") or FR_NAMES.get(en or "") or en or ""
+        if en and fr == en and en not in FR_NAMES:
+            print(f"  ! nom FR manquant (anglais conservé) : {r['fila_color_code']} {en}")
         m["colors"].append({
             "code": r["fila_color_code"],
-            "name": names.get("fr") or names.get("en") or "",
-            "name_en": names.get("en") or None,
+            "name": fr,
+            "name_en": en,
             "hex": [h[:7].upper() for h in r["fila_color"]],
             "finish": KIND.get(r.get("fila_color_type"), "uni"),
         })

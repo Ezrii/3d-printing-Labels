@@ -13,7 +13,11 @@ pub struct LabelData {
     pub title: String,
     /// Code couleur du fabricant (gros chiffres).
     pub code: String,
+    /// Nom français de la couleur (ligne sous le code).
     pub color_name: String,
+    /// Nom anglais de la couleur, imprimé après le français quand il existe.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub color_name_en: Option<String>,
     /// Couleur(s) de la pastille.
     pub hex: Vec<String>,
     pub diameter: f32,
@@ -35,6 +39,7 @@ impl Default for LabelData {
             title: "PLA".into(),
             code: "00000".into(),
             color_name: "Blanc".into(),
+            color_name_en: None,
             hex: vec!["#FFFFFF".into()],
             diameter: 1.75,
             tolerance: 0.03,
@@ -55,6 +60,10 @@ impl LabelData {
             title: m.name.clone(),
             code: c.code.clone(),
             color_name: c.name.clone(),
+            color_name_en: c
+                .name_en
+                .clone()
+                .filter(|e| !e.trim().is_empty()),
             hex: if c.hex.is_empty() {
                 vec!["#888888".into()]
             } else {
@@ -110,6 +119,18 @@ impl LabelData {
         }
     }
 
+    /// Ligne du nom de couleur : « BLANC · WHITE » (français puis anglais si différent).
+    pub fn color_line(&self) -> String {
+        let fr = self.color_name.trim();
+        let en = self.color_name_en.as_deref().map(str::trim).unwrap_or("");
+        match (fr.is_empty(), en.is_empty() || en.eq_ignore_ascii_case(fr)) {
+            (true, true) => String::new(),
+            (true, false) => en.to_uppercase(),
+            (false, true) => fr.to_uppercase(),
+            (false, false) => format!("{} · {}", fr.to_uppercase(), en.to_uppercase()),
+        }
+    }
+
     /// Petite ligne sous le nom de couleur : « BAMBU LAB · PLA ».
     pub fn subline(&self) -> String {
         let b = self.brand.trim();
@@ -157,5 +178,20 @@ mod tests {
         assert_eq!(d.drying_text(), "50 °C · 8 H");
         assert_eq!(normalize_hex("fff").unwrap(), "#FFFFFF");
         assert_eq!(normalize_hex("#5f6367ff").unwrap(), "#5F6367");
+    }
+
+    #[test]
+    fn color_line_fr_then_en() {
+        let mut d = LabelData::default();
+        d.color_name = "Blanc".into();
+        d.color_name_en = Some("White".into());
+        assert_eq!(d.color_line(), "BLANC · WHITE");
+        d.color_name_en = Some("blanc".into());
+        assert_eq!(d.color_line(), "BLANC");
+        d.color_name_en = None;
+        assert_eq!(d.color_line(), "BLANC");
+        d.color_name = String::new();
+        d.color_name_en = Some("White".into());
+        assert_eq!(d.color_line(), "WHITE");
     }
 }
